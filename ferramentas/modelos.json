@@ -26,7 +26,7 @@
     {"papel": "boca no tempo da voz (lip-sync)", "modelo": "LongCat-Video-Avatar", "pesos_gb": null, "memoria": "chegou a 111 GB (medido)", "testado": true,
      "cuidado": "O teto do systemd não enxerga a memória da placa em memória unificada: use o guarda.sh."},
     {"papel": "vozes com emoção", "modelo": "Fish Audio (drama)", "pesos_gb": null, "memoria": "não medido", "testado": false,
-     "cuidado": "Alternativa testada: chatterbox (inemavox), clona o timbre de 10 s de voz."},
+     "cuidado": "Alternativa testada: chatterbox (arckhevox), clona o timbre de 10 s de voz."},
     {"papel": "música", "modelo": "Stable Audio", "pesos_gb": null, "memoria": "não medido", "testado": false,
      "cuidado": "Alternativa testada: trilha livre baixada (Freesound) com licença conferida."},
     {"papel": "legenda", "modelo": "Qwen3-ASR", "pesos_gb": null, "memoria": "não medido", "testado": false,

@@ -1,6 +1,6 @@
 # estudio-drama-local
 
-[![Studio — Drama on your PC](guia/assets/banner-en.jpg)](https://inematds.github.io/estudio-drama-local/guia/en/)
+[![Studio — Drama on your PC](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-estudio-drama-local/guia/en/)
 
 [Português](README.md) · **🇺🇸 English** · [Español](README.es.md)
 
@@ -16,21 +16,21 @@ The method has a name: **studio by route**. The same sequence of 14 prompts serv
 | Route | Who it's for | What runs where | Tested by us |
 |---|---|---|---|
 | **All on your PC** | a card with ~60 GB free (DGX Spark, workstation) | ComfyUI + MiniMax H3 (image and video), optional lip-sync | partial: H3 and LongCat-Avatar ran on a DGX Spark |
-| **Mixed** | PC with a regular NVIDIA card (8 to 48 GB) | free image generation in the cloud (Agnes), local voice, camera in code, ready-made panel from [motor-microdramas](https://github.com/inematds/motor-microdramas) | yes: 8-minute pilot, 4 episodes |
-| **No card** | laptop, Mac, PC without NVIDIA | images via Codex (included in the ChatGPT plan), clips via Kling (spends credits), with [microdrama-diario](https://github.com/inematds/microdrama-diario) | yes: 2 sample episodes |
+| **Mixed** | PC with a regular NVIDIA card (8 to 48 GB) | free image generation in the cloud (Agnes), local voice, camera in code, ready-made panel from [motor-microdramas](https://github.com/linnoff88-dev/motor-microdramas) | yes: 8-minute pilot, 4 episodes |
+| **No card** | laptop, Mac, PC without NVIDIA | images via Codex (included in the ChatGPT plan), clips via Kling (spends credits), with [microdrama-diario](https://github.com/linnoff88-dev/microdrama-diario) | yes: 2 sample episodes |
 
 Why not "all local" for everyone: MiniMax H3 in fp8 loads ~54 GB of weights and needed ~60 GB free in our measurement.
 A 24 GB gaming card can't load this model as it is distributed.
 
 ## 📖 User guide
 
-Full guide, with the 3 animated routes and the request to copy: **https://inematds.github.io/estudio-drama-local/guia/en/**
+Full guide, with the 3 animated routes and the request to copy: **https://linnoff88-dev.github.io/arckhe-estudio-drama-local/guia/en/**
 
 ## How to start (no programming)
 
 Open Claude Code in a new folder and paste:
 
-> Read the repository https://github.com/inematds/estudio-drama-local (the README, the file ferramentas/modelos.json and prompts/prompts.md). Copy the kit into this folder and run the meter (ferramentas/checar_pc.py) on this computer. Tell me, in plain language, which route fits here (local, mixed or no-GPU) and why, what would be installed, how much space it takes and how much it costs per episode. Do not download or install anything before my yes, and before each download show me the model's name, size and license. Every heavy job runs inside ferramentas/guarda.sh, one at a time. With my yes, follow request P01 for my route and make the test plan from P02.
+> Read the repository https://github.com/linnoff88-dev/arckhe-estudio-drama-local (the README, the file ferramentas/modelos.json and prompts/prompts.md). Copy the kit into this folder and run the meter (ferramentas/checar_pc.py) on this computer. Tell me, in plain language, which route fits here (local, mixed or no-GPU) and why, what would be installed, how much space it takes and how much it costs per episode. Do not download or install anything before my yes, and before each download show me the model's name, size and license. Every heavy job runs inside ferramentas/guarda.sh, one at a time. With my yes, follow request P01 for my route and make the test plan from P02.
 
 ## What's in here
 
@@ -45,7 +45,7 @@ Open Claude Code in a new folder and paste:
 
 Legend: 🧠 you + Claude Code · ⚙️ kit tool · 🎬 model or service
 
-1. ⚙️ `git clone https://github.com/inematds/estudio-drama-local && cd estudio-drama-local`
+1. ⚙️ `git clone https://github.com/linnoff88-dev/arckhe-estudio-drama-local && cd estudio-drama-local`
 2. ⚙️ `python3 ferramentas/checar_pc.py` → the route that fits and why
 3. 🧠 **P01** — install only what the route needs, asking before each download (name, size, license)
 4. 🧠🎬 **P02** — an end-to-end test plan; free memory at peak below 10 GB = go back one route
@@ -56,7 +56,7 @@ Legend: 🧠 you + Claude Code · ⚙️ kit tool · 🎬 model or service
 9. 🧠 **P12** — redo only what has notes
 10. ⚙️🎬 **P13** — overnight queue, one item at a time, inside `guarda.sh`
 11. 🧠 **P14** — wrap up and export in 9:16, with the AI label turned on in the platform
-12. 🧠 Where to publish: [drama-ia-onde-publicar](https://github.com/inematds/drama-ia-onde-publicar)
+12. 🧠 Where to publish: [drama-ia-onde-publicar](https://github.com/linnoff88-dev/drama-ia-onde-publicar)
 
 ## How much it costs
 

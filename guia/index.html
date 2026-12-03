@@ -4,33 +4,34 @@
 -->
 <html lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Estúdio — Drama no seu PC: o PC diz o que aguenta, você escreve, a novela sai pronta</title>
-<meta name="description" content="Kit grátis do INEMA. Mede o seu computador e diz qual rota cabe (local, mista ou sem placa) antes de baixar modelos; depois 14 pedidos ao Claude Code levam do personagem ao episódio vertical.">
+<meta name="description" content="Kit grátis do ARCKHÉ AI. Mede o seu computador e diz qual rota cabe (local, mista ou sem placa) antes de baixar modelos; depois 14 pedidos ao Claude Code levam do personagem ao episódio vertical.">
 <meta property="og:title" content="Estúdio — Drama no seu PC">
-<meta property="og:description" content="O PC diz o que aguenta. Você escreve e escolhe. A novela sai pronta. Kit grátis no inema.club, direto na internet.">
-<meta property="og:image" content="https://inematds.github.io/estudio-drama-local/guia/assets/banner.jpg">
+<meta property="og:description" content="O PC diz o que aguenta. Você escreve e escolhe. A novela sai pronta. Kit grátis no https://linnoff88-dev.github.io/arckhe-estudio-drama-local, direto na internet.">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-estudio-drama-local/../capa/capa.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
-    --txt:#e9e9ee; --mut:#9a9aa6;
-    --fill:#FACC15; --tinta:#1a1206;      /* amarelo como preenchimento + letra sobre ele */
-    --amb-t:#FACC15;                      /* amarelo como letra: só no escuro */
-    --link:#FACC15; --foco:#FACC15;
-    --dica:#16161e; --dica-b:#FACC15;
-    --sky:#38bdf8; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a; --dash:#4b4b5a;
+    --txt:#e8e6e0; --mut:#9a97a8;
+    --fill:#6C67BD; --tinta:#0a0a14;      /* amarelo como preenchimento + letra sobre ele */
+    --amb-t:#6C67BD;                      /* amarelo como letra: só no escuro */
+    --link:#6C67BD; --foco:#6C67BD;
+    --dica:#1a1a2e; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
     --txt:#1a1a22; --mut:#5b5b68;
-    --amb-t:#1a1a22; --link:#854d0e; --foco:#1a1a22;
-    --dica:#FEF9C3; --dica-b:#EAB308;
-    --sky:#0369a1; --pro:#b45309;
+    --amb-t:#1a1a22; --link:#6C67BD; --foco:#1a1a22;
+    --dica:#6C67BD; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   *{box-sizing:border-box}
@@ -40,7 +41,7 @@
   h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
   p{margin:0}
   a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
-  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  body.light a{text-decoration-color:#6C67BD;text-decoration-thickness:3px}
   :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
   svg{flex:none}
   .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
@@ -52,7 +53,7 @@
   .topo .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:48px}
   .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
   .marca{display:inline-flex;align-items:center;gap:7px}
-  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .marca .arckhe{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
   .lang{display:inline-flex;gap:2px}
   .lang a{color:var(--mut);padding:.35em .55em;border-radius:6px}
   .lang a.on{color:var(--txt);background:var(--bg2)}
@@ -61,11 +62,11 @@
   .hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:48px;align-items:center;padding-top:40px;padding-bottom:56px}
   .hero h1{letter-spacing:-.03em}
   .nome{display:inline-block;font:800 .9375rem/1.2 Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--amb-t);margin-bottom:14px}
-  body.light .nome{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .25em}
+  body.light .nome{background:linear-gradient(transparent 55%,#6C67BD 55%);padding:0 .25em}
   .manchete{display:block;font-size:clamp(2.3rem,5.2vw,3.6rem);font-weight:800;line-height:1.04}
   .manchete .l{display:block;text-wrap:balance}
   .manchete em{font-style:normal;color:var(--amb-t)}
-  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#6C67BD 62%)}
   .lead{font-size:clamp(1.09rem,1.5vw,1.22rem);line-height:1.55;margin-top:18px;max-width:33em}
   .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
@@ -158,7 +159,7 @@
   footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
   footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
   footer a{color:var(--mut)}
-  footer a.inema{color:var(--sky)}
+  footer a.arckhe{color:var(--sky)}
   .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
 
   @media (max-width:900px){
@@ -195,7 +196,7 @@
   .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
   .marcao .vigia{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
   .marcao .esp{font:800 clamp(1.1rem,2vw,1.35rem)/1.1 Sora,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--amb-t)}
-  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#6C67BD 55%);padding:0 .2em}
   .manchete{font-size:clamp(2.1rem,4.6vw,3.2rem)}
   .banner{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.35)}
   .banner img,.largo img,.pub img{display:block;width:100%;height:auto}
@@ -277,12 +278,12 @@
   .lnk{stroke:var(--mut);stroke-width:2;opacity:.45;stroke-dasharray:3 5}
   .lb{font:600 11.5px Sora,sans-serif;fill:var(--mut)}
   .ping{font:700 12px Sora,sans-serif;fill:var(--amb)}
-  body.light .ping{fill:#854d0e}
-  .tok{fill:var(--amb)} body.light .tok{fill:#EAB308}
+  body.light .ping{fill:#6C67BD}
+  .tok{fill:var(--amb)} body.light .tok{fill:#6C67BD}
   .ring{fill:none;stroke:var(--amb);stroke-width:2;opacity:0}
   .falha{font:600 11.5px Sora,sans-serif;fill:var(--bad)}  /* v2.2: duas imagens à direita no topo (banner ao lado do título, hero ao lado do botão) */
-  :root{--amb:#FACC15;--bad:#F0918A;--nd:#1b1b24;--ndon:#2a2410}
-  body.light{--amb:#a16207;--bad:#A83426;--nd:#ffffff;--ndon:#FEF9C3}
+  :root{--amb:#6C67BD;--bad:#F0918A;--nd:#1b1b24;--ndon:#2a2410}
+  body.light{--amb:#6C67BD;--bad:#A83426;--nd:#ffffff;--ndon:#6C67BD}
   .hero .wrap{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);grid-template-areas:"top f2" "bot f1";column-gap:44px;row-gap:26px;align-items:center}
   .h-top{grid-area:top}.h-bot{grid-area:bot}
   .hero .f1,.hero .f2{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.35)}
@@ -353,9 +354,9 @@
 
 <div class="topo"><div class="wrap">
   <span class="marca">
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-estudio-drama-local" target="_blank" rel="noopener">ARCKHÉ AI</a>
     <span class="sep" aria-hidden="true">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="pro" href="https://linnoff88-dev.github.io/arckhe-estudio-drama-local" target="_blank" rel="noopener">PRO</a>
   </span>
   <nav class="menu" aria-label="Seções">
     <a href="#jeitos">3 rotas</a><a href="#importantes">Questões</a><a href="#comecar">Na prática</a><a href="#video">Vídeo</a><a href="#prova">Medido</a>
@@ -376,7 +377,7 @@
     </h1>
     <p class="lead">Você quer fazer novela curta para o celular no seu computador, sem baixar 50 GB de modelo que não roda. O kit mede a sua máquina e diz qual rota cabe nela. Depois, 14 pedidos ao Claude Code levam você do personagem ao episódio vertical, com proteção para o PC não travar de madrugada.</p>
   </div>
-  <figure class="f2"><img src="assets/banner.jpg" alt="Estúdio de drama: o seu PC mede o que aguenta antes de você baixar qualquer modelo" width="1400" height="788"></figure>
+  <figure class="f2"><img src="../capa/capa.png" alt="Estúdio de drama: o seu PC mede o que aguenta antes de você baixar qualquer modelo" width="1400" height="788"></figure>
   <div class="h-bot">
     <div class="cta">
       <a class="btn" href="#comecar">Copiar o pedido e começar
@@ -429,7 +430,7 @@
 
 <!-- ========== COMO FUNCIONA ========== -->
 <section id="passos"><div class="wrap">
-  <figure class="largo topo-sec"><img src="assets/banner-grade.jpg" alt="Seu estúdio de novela: o problema, o que o PC aguenta, as 3 rotas, como funciona, como começar e a prova" loading="lazy" width="1400" height="788"></figure>
+  <figure class="largo topo-sec"><img src="assets/../capa/capa.png" alt="Seu estúdio de novela: o problema, o que o PC aguenta, as 3 rotas, como funciona, como começar e a prova" loading="lazy" width="1400" height="788"></figure>
   <hr class="risco">
   <p class="kicker">Como funciona</p>
   <h2>Do PC medido ao episódio, em 5 passos</h2>
@@ -498,7 +499,7 @@
       <p>Imagem, vídeo, voz e montagem rodam em casa. Você não paga por episódio, só a energia e o plano do Claude. Em troca, um trabalho pesado de cada vez e o guarda sempre ligado.</p>
       <p class="analogia"><b>Como no dia a dia:</b> é ter a cozinha industrial em casa. Sai barato por prato, mas o fogão grande e a fritadeira não ligam juntos no mesmo disjuntor.</p>
       <ul class="chips"><li>~60 GB de memória livre (medido)</li><li>zero por episódio</li><li>uma tarefa pesada por vez</li></ul>
-      <p class="origem">O modelo de vídeo rodou aqui num DGX Spark; a receita está no kit <a href="https://github.com/inematds/pika-h3-flex" target="_blank" rel="noopener">pika-h3-flex</a>. Os outros modelos dessa rota nós ainda não testamos, e o kit diz isso.</p>
+      <p class="origem">O modelo de vídeo rodou aqui num DGX Spark; a receita está no kit <a href="https://github.com/linnoff88-dev/pika-h3-flex" target="_blank" rel="noopener">pika-h3-flex</a>. Os outros modelos dessa rota nós ainda não testamos, e o kit diz isso.</p>
       </div>
     </article>
     <article class="jeito-l">
@@ -526,7 +527,7 @@
       <p>A imagem sai de um gerador grátis na nuvem, o Agnes: você cria uma conta grátis no site dele e a IA mostra onde pôr a chave de acesso. A voz de cada personagem e a montagem rodam no seu PC. Na maior parte dos planos a câmera se move em código sobre a imagem parada, o que é grátis e não muda o rosto. Já vem com o painel do estúdio pronto.</p>
       <p class="analogia"><b>Como no dia a dia:</b> é pedir o pão na padaria e fazer o recheio em casa. O que pesa vem de fora; o que dá o seu jeito fica com você.</p>
       <ul class="chips"><li>placa NVIDIA comum</li><li>zero por episódio</li><li>painel pronto</li></ul>
-      <p class="origem">É o <a href="https://github.com/inematds/motor-microdramas" target="_blank" rel="noopener">motor-microdramas</a>, com o modo estúdio: versões, notas e fila da noite.</p>
+      <p class="origem">É o <a href="https://github.com/linnoff88-dev/motor-microdramas" target="_blank" rel="noopener">motor-microdramas</a>, com o modo estúdio: versões, notas e fila da noite.</p>
       </div>
     </article>
     <article class="jeito-l">
@@ -553,7 +554,7 @@
       <p>As imagens saem pelo Codex, que vem no plano do ChatGPT que você já paga (a IA instala). Os clipes saem pelo Kling, um site de vídeo com IA que cobra por crédito, e o preço aparece antes do seu OK. É a rota de um episódio por dia.</p>
       <p class="analogia"><b>Como no dia a dia:</b> é o restaurante: você escolhe do cardápio e vê o preço antes de pedir. Não precisa de cozinha.</p>
       <ul class="chips"><li>sem placa</li><li>Kling: ~540 créditos por episódio de 60 s</li><li>preço antes do OK</li></ul>
-      <p class="origem">É o <a href="https://github.com/inematds/microdrama-diario" target="_blank" rel="noopener">microdrama-diario</a>, com dois episódios de exemplo.</p>
+      <p class="origem">É o <a href="https://github.com/linnoff88-dev/microdrama-diario" target="_blank" rel="noopener">microdrama-diario</a>, com dois episódios de exemplo.</p>
       </div>
     </article>
   </div>
@@ -660,13 +661,13 @@
       <button class="btn" id="copiar" type="button">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span id="copiarTxt">Copiar o pedido</span></button>
     </div>
-<pre id="pedidoTxt">Leia o repositório https://github.com/inematds/estudio-drama-local (o README, o arquivo ferramentas/modelos.json e prompts/prompts.md). Copie o kit para esta pasta e rode o medidor (ferramentas/checar_pc.py) neste computador. Me diga, em linguagem simples, qual rota cabe aqui (local, mista ou sem placa) e por quê, o que seria instalado, quanto espaço ocupa e quanto custa por episódio. Não baixe nem instale nada antes do meu sim, e antes de cada download me mostre o nome, o tamanho e a licença do modelo. Todo trabalho pesado roda dentro do ferramentas/guarda.sh, um de cada vez. Com o meu sim, siga o pedido P01 da minha rota e faça o plano de teste do P02.</pre>
+<pre id="pedidoTxt">Leia o repositório https://github.com/linnoff88-dev/arckhe-estudio-drama-local (o README, o arquivo ferramentas/modelos.json e prompts/prompts.md). Copie o kit para esta pasta e rode o medidor (ferramentas/checar_pc.py) neste computador. Me diga, em linguagem simples, qual rota cabe aqui (local, mista ou sem placa) e por quê, o que seria instalado, quanto espaço ocupa e quanto custa por episódio. Não baixe nem instale nada antes do meu sim, e antes de cada download me mostre o nome, o tamanho e a licença do modelo. Todo trabalho pesado roda dentro do ferramentas/guarda.sh, um de cada vez. Com o meu sim, siga o pedido P01 da minha rota e faça o plano de teste do P02.</pre>
   </div>
   <span class="vh" id="aviso" role="status" aria-live="polite"></span>
   <div class="cartoes3">
     <div class="bloco"><h3>Quer só entender, sem instalar?</h3><p class="mut">As três rotas animadas acima e a tabela são a explicação inteira. Não há versão online: o estúdio roda no seu computador.</p></div>
-    <div class="bloco"><h3>Onde baixar?</h3><p class="mut">Não há instalador: é uma pasta com dois programas pequenos e os pedidos. Repositório: <a href="https://github.com/inematds/estudio-drama-local" target="_blank" rel="noopener">github.com/inematds/estudio-drama-local</a>.</p></div>
-    <div class="bloco"><h3>É técnico?</h3><p class="mut">Os comandos, os 14 pedidos completos, os testes e os modelos de cada rota estão no <a href="https://github.com/inematds/estudio-drama-local#readme" target="_blank" rel="noopener">README</a>.</p></div>
+    <div class="bloco"><h3>Onde baixar?</h3><p class="mut">Não há instalador: é uma pasta com dois programas pequenos e os pedidos. Repositório: <a href="https://github.com/linnoff88-dev/arckhe-estudio-drama-local" target="_blank" rel="noopener">github.com/linnoff88-dev/arckhe-estudio-drama-local</a>.</p></div>
+    <div class="bloco"><h3>É técnico?</h3><p class="mut">Os comandos, os 14 pedidos completos, os testes e os modelos de cada rota estão no <a href="https://github.com/linnoff88-dev/arckhe-estudio-drama-local#readme" target="_blank" rel="noopener">README</a>.</p></div>
   </div>
 </div></div></section>
 
@@ -677,8 +678,8 @@
   <p class="sub">Feitos com a rota mista e a rota sem placa. O vídeo explicando o kit entra aqui quando for publicado.</p>
   <!-- VIDEO: entra o explicavideo do projeto quando publicado -->
   <div class="videos">
-    <figure class="short"><a href="https://inematds.github.io/motor-microdramas/guia/" target="_blank" rel="noopener"><img src="assets/fichas.jpg" alt="Fichas dos personagens do piloto O Patriarca Pisca" loading="lazy"><span class="play" aria-hidden="true">▶</span></a><figcaption>Rota mista: ver o piloto de 8 minutos no guia do motor</figcaption></figure>
-    <figure class="short"><a href="https://inematds.github.io/microdrama-diario/guia/" target="_blank" rel="noopener"><img src="https://inematds.github.io/microdrama-diario/guia/assets/ep-padaria.jpg" alt="Episódio de exemplo A herdeira da padaria" loading="lazy"><span class="play" aria-hidden="true">▶</span></a><figcaption>Rota sem placa: ver os episódios no guia do kit diário</figcaption></figure>
+    <figure class="short"><a href="https://linnoff88-dev.github.io/arckhe-estudio-drama-local/guia/" target="_blank" rel="noopener"><img src="assets/fichas.jpg" alt="Fichas dos personagens do piloto O Patriarca Pisca" loading="lazy"><span class="play" aria-hidden="true">▶</span></a><figcaption>Rota mista: ver o piloto de 8 minutos no guia do motor</figcaption></figure>
+    <figure class="short"><a href="https://linnoff88-dev.github.io/arckhe-estudio-drama-local/guia/" target="_blank" rel="noopener"><img src="https://linnoff88-dev.github.io/arckhe-estudio-drama-local/guia/assets/ep-padaria.jpg" alt="Episódio de exemplo A herdeira da padaria" loading="lazy"><span class="play" aria-hidden="true">▶</span></a><figcaption>Rota sem placa: ver os episódios no guia do kit diário</figcaption></figure>
   </div>
 </div></section>
 
@@ -704,14 +705,14 @@
     <details><summary>Custa alguma coisa?</summary><p>O kit é grátis e aberto. Você precisa do plano pago do Claude. Na rota local e na mista não há custo por episódio; na rota sem placa, o Kling gasta crédito.</p></details>
     <details><summary>O meu PC de jogo roda tudo local?</summary><p>Pelo que medimos, não: o modelo de vídeo local pediu cerca de 60 GB de memória livre. O PC de jogo fica na rota mista, que roda a voz e a montagem nele.</p></details>
     <details><summary>Posso usar a foto de uma pessoa real como personagem?</summary><p>Só com a autorização dela. Sem foto, a IA cria o personagem pela descrição.</p></details>
-    <details><summary>Onde eu publico depois?</summary><p>O kit <a href="https://inematds.github.io/drama-ia-onde-publicar/guia/" target="_blank" rel="noopener">Onde publicar meu drama de IA</a> lista 26 lugares com a fonte oficial e escreve o e-mail para as plataformas.</p></details>
+    <details><summary>Onde eu publico depois?</summary><p>O kit <a href="https://linnoff88-dev.github.io/arckhe-estudio-drama-local/guia/" target="_blank" rel="noopener">Onde publicar meu drama de IA</a> lista 26 lugares com a fonte oficial e escreve o e-mail para as plataformas.</p></details>
   </div>
 </div></div></section>
 
 <!-- ========== FECHO ========== -->
 <section class="fecho"><div class="wrap">
   <h2>E você: que novela contaria se o PC fizesse o trabalho pesado?</h2>
-  <p>Venha contar e ver outros kits grátis no <a href="https://inema.club" target="_blank" rel="noopener">inema.club</a>, direto na internet.</p>
+  <p>Venha contar e ver outros kits grátis no <a href="https://linnoff88-dev.github.io/arckhe-estudio-drama-local" target="_blank" rel="noopener">https://linnoff88-dev.github.io/arckhe-estudio-drama-local</a>, direto na internet.</p>
   <div class="cta"><a class="btn" href="#comecar">Ir para o pedido</a></div>
 </div></section>
 
@@ -719,9 +720,9 @@
 
 <footer><div class="wrap">
   <nav aria-label="Rodapé">
-    <span>Estúdio — Drama no seu PC · kit do INEMA</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <a href="https://github.com/inematds/estudio-drama-local" target="_blank" rel="noopener">GitHub</a>
+    <span>Estúdio — Drama no seu PC · kit do ARCKHÉ AI</span>
+    <a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-estudio-drama-local" target="_blank" rel="noopener">ARCKHÉ AI</a>
+    <a href="https://github.com/linnoff88-dev/arckhe-estudio-drama-local" target="_blank" rel="noopener">GitHub</a>
   </nav>
   <button class="tema" id="tema" type="button">Tema claro</button>
 </div></footer>

@@ -1,6 +1,6 @@
 # estudio-drama-local
 
-[![Estúdio — Drama no seu PC](guia/assets/banner.jpg)](https://inematds.github.io/estudio-drama-local/guia/)
+[![Estúdio — Drama no seu PC](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-estudio-drama-local/guia/)
 
 **🇧🇷 Português** · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)
 
@@ -16,21 +16,21 @@ O método tem nome: **estúdio por rota**. A mesma sequência de 14 prompts serv
 | Rota | Para quem | O que roda onde | Testada por nós |
 |---|---|---|---|
 | **Tudo no seu PC** | placa com ~60 GB livres (DGX Spark, estação de trabalho) | ComfyUI + MiniMax H3 (imagem e vídeo), lip-sync opcional | parcial: H3 e LongCat-Avatar rodaram num DGX Spark |
-| **Misto** | PC com placa NVIDIA comum (8 a 48 GB) | imagem grátis na nuvem (Agnes), voz local, câmera em código, painel pronto do [motor-microdramas](https://github.com/inematds/motor-microdramas) | sim: piloto de 8 min, 4 episódios |
-| **Sem placa** | notebook, Mac, PC sem NVIDIA | imagens pelo Codex (vem no plano do ChatGPT), clipes pelo Kling (gasta crédito), com o [microdrama-diario](https://github.com/inematds/microdrama-diario) | sim: 2 episódios de exemplo |
+| **Misto** | PC com placa NVIDIA comum (8 a 48 GB) | imagem grátis na nuvem (Agnes), voz local, câmera em código, painel pronto do [motor-microdramas](https://github.com/linnoff88-dev/motor-microdramas) | sim: piloto de 8 min, 4 episódios |
+| **Sem placa** | notebook, Mac, PC sem NVIDIA | imagens pelo Codex (vem no plano do ChatGPT), clipes pelo Kling (gasta crédito), com o [microdrama-diario](https://github.com/linnoff88-dev/microdrama-diario) | sim: 2 episódios de exemplo |
 
 Por que não "tudo local" para todo mundo: o MiniMax H3 em fp8 carrega ~54 GB de pesos e pediu ~60 GB livres na nossa medição.
 Uma placa de jogo de 24 GB não carrega esse modelo como ele é distribuído.
 
 ## 📖 Guia de uso
 
-Guia completo, com as 3 rotas animadas e o pedido para copiar: **https://inematds.github.io/estudio-drama-local/guia/**
+Guia completo, com as 3 rotas animadas e o pedido para copiar: **https://linnoff88-dev.github.io/arckhe-estudio-drama-local/guia/**
 
 ## Como começar (sem programar)
 
 Abra o Claude Code numa pasta nova e cole:
 
-> Leia o repositório https://github.com/inematds/estudio-drama-local (o README, o arquivo ferramentas/modelos.json e prompts/prompts.md). Copie o kit para esta pasta e rode o medidor (ferramentas/checar_pc.py) neste computador. Me diga, em linguagem simples, qual rota cabe aqui (local, mista ou sem placa) e por quê, o que seria instalado, quanto espaço ocupa e quanto custa por episódio. Não baixe nem instale nada antes do meu sim, e antes de cada download me mostre o nome, o tamanho e a licença do modelo. Todo trabalho pesado roda dentro do ferramentas/guarda.sh, um de cada vez. Com o meu sim, siga o pedido P01 da minha rota e faça o plano de teste do P02.
+> Leia o repositório https://github.com/linnoff88-dev/arckhe-estudio-drama-local (o README, o arquivo ferramentas/modelos.json e prompts/prompts.md). Copie o kit para esta pasta e rode o medidor (ferramentas/checar_pc.py) neste computador. Me diga, em linguagem simples, qual rota cabe aqui (local, mista ou sem placa) e por quê, o que seria instalado, quanto espaço ocupa e quanto custa por episódio. Não baixe nem instale nada antes do meu sim, e antes de cada download me mostre o nome, o tamanho e a licença do modelo. Todo trabalho pesado roda dentro do ferramentas/guarda.sh, um de cada vez. Com o meu sim, siga o pedido P01 da minha rota e faça o plano de teste do P02.
 
 ## O que tem aqui
 
@@ -45,7 +45,7 @@ Abra o Claude Code numa pasta nova e cole:
 
 Legenda: 🧠 você + Claude Code · ⚙️ ferramenta do kit · 🎬 modelo ou serviço
 
-1. ⚙️ `git clone https://github.com/inematds/estudio-drama-local && cd estudio-drama-local`
+1. ⚙️ `git clone https://github.com/linnoff88-dev/arckhe-estudio-drama-local && cd estudio-drama-local`
 2. ⚙️ `python3 ferramentas/checar_pc.py` → a rota que cabe e por quê
 3. 🧠 **P01** — instalar só o que a rota pede, com pergunta antes de cada download (nome, tamanho, licença)
 4. 🧠🎬 **P02** — um plano de teste do começo ao fim; memória livre no pico abaixo de 10 GB = volte uma rota
@@ -56,7 +56,7 @@ Legenda: 🧠 você + Claude Code · ⚙️ ferramenta do kit · 🎬 modelo ou 
 9. 🧠 **P12** — refazer só o que tem nota
 10. ⚙️🎬 **P13** — fila da noite, um item por vez, dentro do `guarda.sh`
 11. 🧠 **P14** — fechar e exportar em 9:16, com o rótulo de IA ligado na plataforma
-12. 🧠 Onde publicar: [drama-ia-onde-publicar](https://github.com/inematds/drama-ia-onde-publicar)
+12. 🧠 Onde publicar: [drama-ia-onde-publicar](https://github.com/linnoff88-dev/drama-ia-onde-publicar)
 
 ## Quanto custa
 

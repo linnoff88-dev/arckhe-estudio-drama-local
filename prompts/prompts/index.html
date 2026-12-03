@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prompts — ARCKHÉ AI</title>
+<link rel="icon" href="https://linnoff88-dev.github.io/arckhe-estudio-drama-local/capa/favicon.ico" type="image/x-icon">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Sora,'Segoe UI',system-ui,sans-serif;background:#0a0a14;color:#e8e6e0;min-height:100vh;line-height:1.6}
+.hero{background:radial-gradient(ellipse at 30% 20%,#1a1a2e 0%,#0a0a14 70%);padding:2.5rem 1.5rem;text-align:center;border-bottom:1px solid #26263a}
+.hero h1{font-size:2rem;background:linear-gradient(135deg,#6C67BD,#697B93);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero p{color:#AA85B1;margin:.5rem auto;max-width:700px}
+.wrap{max-width:820px;margin:0 auto;padding:2rem 1.5rem}
+.wrap h2{color:#6C67BD;font-size:1.25rem;margin:1.5rem 0 .8rem;border-bottom:1px solid #26263a;padding-bottom:.4rem}
+.wrap h3{color:#AA85B1;font-size:1.05rem;margin:1rem 0 .5rem}
+.wrap p{margin:.8rem 0}
+.wrap strong{color:#AA85B1}
+pre{background:#14141f;border:1px solid #26263a;border-radius:8px;padding:1rem;overflow-x:auto;margin:1rem 0;font-size:.85rem;color:#d8b4fe}
+code{background:#1a1a2e;padding:.1rem .3rem;border-radius:4px;color:#AA85B1;font-size:.9em}
+table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.88rem}
+th{background:#14141f;color:#6C67BD;text-align:left;padding:.6rem;border:1px solid #26263a}
+td{padding:.6rem;border:1px solid #26263a;color:#c7c2d0}
+.wrap ul,.wrap ol{margin:.8rem 0 .8rem 1.2rem}
+.wrap li{margin:.4rem 0}
+.wrap a{color:#697B93}
+.nav{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;padding:1rem}
+.nav a{color:#697B93;text-decoration:none;padding:.5rem 1rem;border:1px solid #26263a;border-radius:8px}
+.nav a:hover{border-color:#6C67BD;color:#6C67BD}
+.rodape{text-align:center;padding:2rem;color:#6b6880;font-size:.85rem}
+.rodape a{color:#697B93}
+</style>
+</head>
+<body>
+<div class="hero"><h1>Prompts</h1><p>ARCKHÉ AI</p></div>
+<div class="nav"><a href="https://linnoff88-dev.github.io/arckhe-estudio-drama-local/">Início</a><a href="https://linnoff88-dev.github.io/arckhe-estudio-drama-local/prompts/">Prompts</a><a href="https://linnoff88-dev.github.io/arckhe-estudio-drama-local/docs/">Docs</a></div>
+<div class="wrap">
+<p>Cole no Claude Code aberto na pasta do seu estúdio (<code>mkdir meu-estudio && cd meu-estudio && claude</code>).</p>
+<p>Antes do P01, rode <code>python3 ferramentas/checar_pc.py</code> (deste kit) e anote a rota: <strong>local</strong>, <strong>misto</strong> ou <strong>sem placa</strong>.</p>
+<p>Cada prompt diz o que muda em cada rota. Os trechos entre <code><…></code> são seus.</p>
+<p>---</p>
+<h2>1 · MONTAR</h2>
+<h3>P01 · Instalar o que a sua rota pede</h3>
+<pre>
+Leia o kit https://github.com/linnoff88-dev/arckhe-estudio-drama-local (README e ferramentas/modelos.json).
+O checar_pc.py deu a rota &lt;local | misto | sem placa&gt; nesta máquina.
+Instale só o que essa rota pede. Me pergunte ANTES de cada download, dizendo o nome, o tamanho e a licença
+(abra a página oficial do modelo e confira se o uso que eu quero é permitido no meu país).
+Todo programa pesado roda dentro do ferramentas/guarda.sh com 10 GB de folga, e um de cada vez.
+Se eu estiver no Windows, me guie para instalar o WSL (o Linux de graça dentro do Windows) e rode o kit lá dentro.
+Se a rota pedir uma conta ou chave (Agnes, Kling), me mostre o site, o passo a passo para criar e onde guardar a chave, sem colocá-la no chat.
+</pre>
+<ul>
+<li><strong>local:</strong> ComfyUI + MiniMax H3 (imagem e vídeo) e, se quiser boca sincronizada, o LongCat-Avatar.</li>
+<li><strong>misto:</strong> clone o https://github.com/linnoff88-dev/motor-microdramas (imagem Agnes grátis: conta grátis em agnes-ai.com e a chave no .env; voz local, câmera em código, painel pronto).</li>
+<li><strong>sem placa:</strong> clone o https://github.com/linnoff88-dev/microdrama-diario (imagens pelo Codex, que vem no plano do ChatGPT; clipes pelo Kling, que gasta crédito).</li>
+</ul>
+<h3>P02 · Um plano de teste, do começo ao fim</h3>
+<pre>
+Agora faça um plano de teste inteiro: uma imagem, um movimento de 5 segundos, uma fala com voz e a montagem em 9:16.
+Não pare para me perguntar no meio. No fim me diga quanto tempo levou cada parte e quanto de memória sobrou no pico.
+</pre>
+<p>Se a memória livre no pico ficou abaixo de 10 GB, volte para a rota de baixo antes de seguir.</p>
+<p>---</p>
+<h2>2 · PAINEL</h2>
+<h3>P03 · O seu painel de controle</h3>
+<pre>
+Faça um painel para o meu estúdio, que eu abro no navegador e instalo como app. Quero ver a placa de vídeo e a memória,
+a fila do que está gerando, e planejar ali: títulos, episódios, personagens, vozes e planos. Cada plano mostra as
+versões geradas, a escolhida, um campo de nota e um &quot;aprovado&quot;. Só no 127.0.0.1.
+</pre>
+<p>Na rota <strong>misto</strong> o painel já vem pronto: <code>python3 motor.py painel</code> (motor-microdramas).</p>
+<p>---</p>
+<h2>3 · PLANEJAR</h2>
+<h3>P04 · Fichas dos personagens</h3>
+<pre>
+Faça a ficha de &lt;personagem 1&gt;, &lt;personagem 2&gt; e &lt;personagem 3&gt; a partir das fotos da pasta elenco/ (ou da descrição
+em elenco/descricoes.md), e mostre no painel. Cada ficha: rosto de frente, corpo inteiro, roupa e o prompt visual que
+vai em todo plano. Use a ficha como imagem de referência em todo plano em que o personagem aparece.
+</pre>
+<p>Foto de pessoa real só com autorização dela.</p>
+<h3>P05 · Vozes de amostra</h3>
+<pre>
+Faça uma voz de amostra para cada personagem, a partir das notas de voz no painel (idade, ritmo, sotaque, humor).
+Use a mesma frase de teste para todos. Me deixe ouvir antes de escolher.
+</pre>
+<h3>P06 · A memória da série</h3>
+<pre>
+Guarde no painel, na memória da série, os lugares (&lt;lugar&gt;), os objetos que voltam (&lt;objeto&gt;) e as minhas regras
+(&lt;ex.: ninguém sabe do testamento até o episódio 3&gt;), para todo episódio usar. Antes de escrever uma cena,
+confira na memória quem já sabe cada segredo.
+</pre>
+<h3>P07 · Escrever o episódio junto comigo</h3>
+<pre>
+Vamos escrever o episódio &lt;N&gt; de &lt;série&gt;: &lt;75&gt; segundos, duas pessoas, um lugar e uma surpresa no fim.
+Me mostre o roteiro, espere meu OK, e então ponha a lista de planos no painel (enquadramento, quem aparece, fala).
+</pre>
+<p>---</p>
+<h2>4 · PRODUZIR</h2>
+<h3>P08 · Imagens dos planos aprovados</h3>
+<pre>
+Faça as imagens de todos os planos aprovados do episódio &lt;N&gt;, duas versões de cada.
+</pre>
+<h3>P09 · Animar um plano em duas versões</h3>
+<pre>
+Anime o plano &lt;7&gt; duas vezes: &lt;ela empurra a chave pelo balcão&gt;. Plano com fala fica com a imagem parada e
+movimento de câmera, para a boca não brigar com a voz.
+</pre>
+<ul>
+<li><strong>sem placa:</strong> o Kling gasta crédito: me mostre o preço e espere o meu OK antes.</li>
+</ul>
+<h3>P10 · A mesma fala em dois tons</h3>
+<pre>
+Grave a fala de &lt;personagem&gt; no plano &lt;7&gt; de dois jeitos: primeiro educada, depois como quem segura o choro.
+Confira cada áudio: se passar de 1 segundo por palavra, refaça (a voz às vezes repete a frase e inventa palavras).
+</pre>
+<h3>P11 · Boca no tempo da voz (opcional)</h3>
+<pre>
+Faça a boca acompanhar a voz nos closes com fala, um plano por vez, dentro do guarda.sh.
+</pre>
+<p>Só na rota <strong>local</strong> e com o modelo de lip-sync já testado no P02. Nas outras rotas, pule: o close com fala fica com câmera.</p>
+<h3>P12 · Refazer o que tem nota</h3>
+<pre>
+Refaça cada versão que tem nota no painel, usando a nota. Não mexa no que não tem nota.
+</pre>
+<h3>P13 · A fila da noite</h3>
+<pre>
+Ponha na fila desta noite todo plano aprovado que ainda não tem vídeo, duas versões de cada, um por vez,
+dentro do guarda.sh. Mostre o progresso no painel e me deixe um resumo de manhã: feitos, falhas e por quê.
+</pre>
+<h3>P14 · Fechar e exportar</h3>
+<pre>
+Feche o episódio &lt;N&gt;: trilha baixa, o som do &lt;objeto&gt;, legenda em &lt;português&gt;, nome do personagem na primeira fala,
+e exporte o episódio final em 9:16. Antes de publicar, ligue o rótulo de conteúdo feito com IA na plataforma.
+</pre>
+<p>Onde publicar e como escrever o e-mail para as plataformas: https://github.com/linnoff88-dev/drama-ia-onde-publicar</p>
+</div>
+<div class="rodape">ARCKHÉ AI · <a href="https://linnoff88-dev.github.io/arckhe-estudio-drama-local/">arckhe-estudio-drama-local</a></div>
+</body>
+</html>

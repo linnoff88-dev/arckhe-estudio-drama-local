@@ -10,7 +10,7 @@ Cada prompt diz o que muda em cada rota. Os trechos entre `<…>` são seus.
 
 ### P01 · Instalar o que a sua rota pede
 ```
-Leia o kit https://github.com/inematds/estudio-drama-local (README e ferramentas/modelos.json).
+Leia o kit https://github.com/linnoff88-dev/arckhe-estudio-drama-local (README e ferramentas/modelos.json).
 O checar_pc.py deu a rota <local | misto | sem placa> nesta máquina.
 Instale só o que essa rota pede. Me pergunte ANTES de cada download, dizendo o nome, o tamanho e a licença
 (abra a página oficial do modelo e confira se o uso que eu quero é permitido no meu país).
@@ -19,8 +19,8 @@ Se eu estiver no Windows, me guie para instalar o WSL (o Linux de graça dentro 
 Se a rota pedir uma conta ou chave (Agnes, Kling), me mostre o site, o passo a passo para criar e onde guardar a chave, sem colocá-la no chat.
 ```
 - **local:** ComfyUI + MiniMax H3 (imagem e vídeo) e, se quiser boca sincronizada, o LongCat-Avatar.
-- **misto:** clone o https://github.com/inematds/motor-microdramas (imagem Agnes grátis: conta grátis em agnes-ai.com e a chave no .env; voz local, câmera em código, painel pronto).
-- **sem placa:** clone o https://github.com/inematds/microdrama-diario (imagens pelo Codex, que vem no plano do ChatGPT; clipes pelo Kling, que gasta crédito).
+- **misto:** clone o https://github.com/linnoff88-dev/motor-microdramas (imagem Agnes grátis: conta grátis em agnes-ai.com e a chave no .env; voz local, câmera em código, painel pronto).
+- **sem placa:** clone o https://github.com/linnoff88-dev/microdrama-diario (imagens pelo Codex, que vem no plano do ChatGPT; clipes pelo Kling, que gasta crédito).
 
 ### P02 · Um plano de teste, do começo ao fim
 ```
@@ -116,4 +116,4 @@ dentro do guarda.sh. Mostre o progresso no painel e me deixe um resumo de manhã
 Feche o episódio <N>: trilha baixa, o som do <objeto>, legenda em <português>, nome do personagem na primeira fala,
 e exporte o episódio final em 9:16. Antes de publicar, ligue o rótulo de conteúdo feito com IA na plataforma.
 ```
-Onde publicar e como escrever o e-mail para as plataformas: https://github.com/inematds/drama-ia-onde-publicar
+Onde publicar e como escrever o e-mail para as plataformas: https://github.com/linnoff88-dev/drama-ia-onde-publicar

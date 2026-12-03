@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>arckhe-estudio-drama-local — ARCKHÉ AI</title>
+<link rel="icon" href="https://linnoff88-dev.github.io/arckhe-estudio-drama-local/capa/favicon.ico" type="image/x-icon">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Sora,'Segoe UI',system-ui,sans-serif;background:#0a0a14;color:#e8e6e0;min-height:100vh;line-height:1.6}
+.hero{background:radial-gradient(ellipse at 30% 20%,#1a1a2e 0%,#0a0a14 70%);padding:3rem 1.5rem;text-align:center;border-bottom:1px solid #26263a}
+.hero h1{font-size:2.3rem;background:linear-gradient(135deg,#6C67BD,#697B93);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero p{color:#AA85B1;margin:1rem auto;max-width:700px}
+.nav{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;padding:1rem}
+.nav a{color:#697B93;text-decoration:none;padding:.5rem 1rem;border:1px solid #26263a;border-radius:8px}
+.nav a:hover{border-color:#6C67BD;color:#6C67BD}
+.wrap{max-width:860px;margin:0 auto;padding:2rem 1.5rem}
+.wrap h2{color:#6C67BD;font-size:1.3rem;margin:1.8rem 0 .8rem;border-bottom:1px solid #26263a;padding-bottom:.4rem}
+.wrap h3{color:#AA85B1;font-size:1.05rem;margin:1rem 0 .5rem}
+.wrap p{margin:.8rem 0}
+.wrap strong{color:#AA85B1}
+.wrap a{color:#697B93}
+.wrap ul,.wrap ol{margin:.8rem 0 .8rem 1.3rem}
+.wrap li{margin:.4rem 0}
+pre{background:#14141f;border:1px solid #26263a;border-radius:8px;padding:1rem;overflow-x:auto;margin:1rem 0;font-size:.85rem;color:#d8b4fe}
+code{background:#1a1a2e;padding:.1rem .3rem;border-radius:4px;color:#AA85B1;font-size:.9em}
+table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.88rem}
+th{background:#14141f;color:#6C67BD;text-align:left;padding:.6rem;border:1px solid #26263a}
+td{padding:.6rem;border:1px solid #26263a;color:#c7c2d0}
+img{max-width:100%;height:auto;border-radius:8px;margin:1rem 0}
+.rodape{text-align:center;padding:2rem;color:#6b6880;font-size:.85rem}
+.rodape a{color:#697B93}
+</style>
+</head>
+<body>
+<div class="hero"><h1>arckhe-estudio-drama-local</h1><p>🇧🇷 Português · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)</p></div>
+<div class="nav"><a href="https://linnoff88-dev.github.io/arckhe-estudio-drama-local/">Início</a><a href="https://linnoff88-dev.github.io/arckhe-estudio-drama-local/guia/">Guia</a></div>
+<div class="wrap">
+<h1>estudio-drama-local</h1>
+<p><a href="capa/capa.png">![Estúdio — Drama no seu PC</a>](https://linnoff88-dev.github.io/arckhe-estudio-drama-local/guia/)</p>
+<p><strong>🇧🇷 Português</strong> · 🇺🇸 <a href="README.en.md">English</a> · 🇪🇸 <a href="README.es.md">Español</a></p>
+<h2>O que é</h2>
+<p>Você quer montar um estúdio de novela curta (microdrama) no seu próprio PC, com o Claude Code fazendo a parte chata:</p>
+<p>imagens, versões, vozes, fila da noite e a montagem em 9:16, enquanto você escreve e escolhe. O <strong>estudio-drama-local</strong></p>
+<p>é um kit grátis que primeiro <strong>mede o seu PC e diz qual rota cabe nele</strong>, antes de você baixar 50 GB de modelo que não roda.</p>
+<p>Depois são 14 prompts em ordem, do "instale" ao "exporte o episódio", com proteção para a máquina não travar.</p>
+<p>O método tem nome: <strong>estúdio por rota</strong>. A mesma sequência de 14 prompts serve a três máquinas:</p>
+<table>
+<tr><th>Rota</th><th>Para quem</th><th>O que roda onde</th><th>Testada por nós</th></tr>
+<tr><th>**Tudo no seu PC**</th><th>placa com ~60 GB livres (DGX Spark, estação de trabalho)</th><th>ComfyUI + MiniMax H3 (imagem e vídeo), lip-sync opcional</th><th>parcial: H3 e LongCat-Avatar rodaram num DGX Spark</th></tr>
+<tr><th>**Misto**</th><th>PC com placa NVIDIA comum (8 a 48 GB)</th><th>imagem grátis na nuvem (Agnes), voz local, câmera em código, painel pronto do [motor-microdramas](https://github.com/linnoff88-dev/motor-microdramas)</th><th>sim: piloto de 8 min, 4 episódios</th></tr>
+<tr><th>**Sem placa**</th><th>notebook, Mac, PC sem NVIDIA</th><th>imagens pelo Codex (vem no plano do ChatGPT), clipes pelo Kling (gasta crédito), com o [microdrama-diario](https://github.com/linnoff88-dev/microdrama-diario)</th><th>sim: 2 episódios de exemplo</th></tr>
+</table>
+<p>Por que não "tudo local" para todo mundo: o MiniMax H3 em fp8 carrega ~54 GB de pesos e pediu ~60 GB livres na nossa medição.</p>
+<p>Uma placa de jogo de 24 GB não carrega esse modelo como ele é distribuído.</p>
+<h2>📖 Guia de uso</h2>
+<p>Guia completo, com as 3 rotas animadas e o pedido para copiar: <strong>https://linnoff88-dev.github.io/arckhe-estudio-drama-local/guia/</strong></p>
+<h2>Como começar (sem programar)</h2>
+<p>Abra o Claude Code numa pasta nova e cole:</p>
+<p>> Leia o repositório https://github.com/linnoff88-dev/arckhe-estudio-drama-local (o README, o arquivo ferramentas/modelos.json e prompts/prompts.md). Copie o kit para esta pasta e rode o medidor (ferramentas/checar_pc.py) neste computador. Me diga, em linguagem simples, qual rota cabe aqui (local, mista ou sem placa) e por quê, o que seria instalado, quanto espaço ocupa e quanto custa por episódio. Não baixe nem instale nada antes do meu sim, e antes de cada download me mostre o nome, o tamanho e a licença do modelo. Todo trabalho pesado roda dentro do ferramentas/guarda.sh, um de cada vez. Com o meu sim, siga o pedido P01 da minha rota e faça o plano de teste do P02.</p>
+<h2>O que tem aqui</h2>
+<table>
+<tr><th>Arquivo</th><th>O quê</th></tr>
+<tr><th>`ferramentas/checar_pc.py`</th><th>mede placa, memória e disco e diz a rota (`--json`, ou simule outra máquina com `--vram 24 --ram 64`)</th></tr>
+<tr><th>`ferramentas/guarda.sh`</th><th>roda um trabalho pesado e o derruba se a memória livre cair abaixo do limite (o teto do sistema não enxerga a memória da placa em memória unificada)</th></tr>
+<tr><th>`ferramentas/modelos.json`</th><th>os modelos de cada papel, com a memória **medida** ou &quot;não medido&quot;, e a alternativa testada</th></tr>
+<tr><th>`prompts/prompts.md`</th><th>os 14 prompts, com o que muda em cada rota</th></tr>
+</table>
+<h2>O processo, do início ao fim</h2>
+<p>Legenda: 🧠 você + Claude Code · ⚙️ ferramenta do kit · 🎬 modelo ou serviço</p>
+<p>1. ⚙️ <code>git clone https://github.com/linnoff88-dev/arckhe-estudio-drama-local && cd estudio-drama-local</code></p>
+<p>2. ⚙️ <code>python3 ferramentas/checar_pc.py</code> → a rota que cabe e por quê</p>
+<p>3. 🧠 <strong>P01</strong> — instalar só o que a rota pede, com pergunta antes de cada download (nome, tamanho, licença)</p>
+<p>4. 🧠🎬 <strong>P02</strong> — um plano de teste do começo ao fim; memória livre no pico abaixo de 10 GB = volte uma rota</p>
+<p>5. 🧠 <strong>P03</strong> — o painel (na rota misto já vem pronto: <code>python3 motor.py painel</code>)</p>
+<p>6. 🧠 <strong>P04–P07</strong> — fichas dos personagens, vozes de amostra, memória da série, o episódio escrito com você</p>
+<p>7. 🧠🎬 <strong>P08–P10</strong> — imagens em duas versões, animação em duas versões, a mesma fala em dois tons</p>
+<p>8. 🧠🎬 <strong>P11</strong> — boca no tempo da voz, só na rota local e se o P02 passou</p>
+<p>9. 🧠 <strong>P12</strong> — refazer só o que tem nota</p>
+<p>10. ⚙️🎬 <strong>P13</strong> — fila da noite, um item por vez, dentro do <code>guarda.sh</code></p>
+<p>11. 🧠 <strong>P14</strong> — fechar e exportar em 9:16, com o rótulo de IA ligado na plataforma</p>
+<p>12. 🧠 Onde publicar: <a href="https://github.com/linnoff88-dev/drama-ia-onde-publicar">drama-ia-onde-publicar</a></p>
+<h2>Quanto custa</h2>
+<ul>
+<li><strong>Rota local:</strong> zero por episódio em IA; você paga o plano do Claude e a energia.</li>
+<li><strong>Rota misto:</strong> zero por episódio (Agnes grátis: conta em agnes-ai.com e a chave própria, voz e câmera locais).</li>
+<li><strong>Rota sem placa:</strong> imagens no seu plano do ChatGPT; Kling ≈ 9 créditos por segundo em 720p com som (medido no microdrama-diario).</li>
+</ul>
+<h2>Instalação técnica</h2>
+<p>Python 3.10+ (só biblioteca padrão), Bash, o Claude Code. Linux, ou Mac na rota sem placa. No Windows, dentro do WSL (o Linux grátis do Windows; não testado por nós).</p>
+<pre>
+python3 ferramentas/checar_pc.py
+ferramentas/guarda.sh 10 -- python3 main.py --listen 127.0.0.1     # exemplo: ComfyUI protegido
+python3 -m pytest tests -q                                          # 9 testes, sem rede e sem placa
+</pre>
+<h2>Antes de baixar um modelo</h2>
+<ul>
+<li>Confira a licença e o país na página oficial: alguns modelos não liberam uso comercial ou não estão disponíveis em todo país.</li>
+<li>Foto de pessoa real como personagem só com autorização dela.</li>
+<li>Um trabalho pesado por vez. Dois juntos (vídeo + lip-sync, ou vídeo + render) já derrubaram a nossa máquina de teste.</li>
+</ul>
+<h2>Licença</h2>
+<p>MIT.</p>
+</div>
+<div class="rodape">ARCKHÉ AI · <a href="https://github.com/linnoff88-dev/arckhe-estudio-drama-local">arckhe-estudio-drama-local</a></div>
+</body>
+</html>
