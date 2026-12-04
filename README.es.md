@@ -1,6 +1,6 @@
 # estudio-drama-local
 
-[![Estudio — Drama en tu PC](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-estudio-drama-local/guia/es/)
+[![Estudio — Drama en tu PC](https://linnoff88-dev.github.io/arckhe-estudio-drama-local/guia/)](https://linnoff88-dev.github.io/arckhe-estudio-drama-local/guia/es/)
 
 🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · **🇪🇸 Español**
 
@@ -16,8 +16,8 @@ El método tiene nombre: **estudio por ruta**. La misma secuencia de 14 prompts 
 | Ruta | Para quién | Qué corre dónde | Probada por nosotros |
 |---|---|---|---|
 | **Todo en tu PC** | tarjeta con ~60 GB libres (DGX Spark, estación de trabajo) | ComfyUI + MiniMax H3 (imagen y video), lip-sync opcional | parcial: H3 y LongCat-Avatar corrieron en un DGX Spark |
-| **Mixta** | PC con tarjeta NVIDIA común (8 a 48 GB) | imagen gratis en la nube (Agnes), voz local, cámara en código, panel listo del [motor-microdramas](https://github.com/linnoff88-dev/motor-microdramas) | sí: piloto de 8 min, 4 episodios |
-| **Sin tarjeta** | notebook, Mac, PC sin NVIDIA | imágenes con Codex (viene en el plan de ChatGPT), clips con Kling (gasta crédito), con el [microdrama-diario](https://github.com/linnoff88-dev/microdrama-diario) | sí: 2 episodios de ejemplo |
+| **Mixta** | PC con tarjeta NVIDIA común (8 a 48 GB) | imagen gratis en la nube (Agnes), voz local, cámara en código, panel listo del [motor-microdramas](https://github.com/linnoff88-dev/arckhe-motor-microdramas) | sí: piloto de 8 min, 4 episodios |
+| **Sin tarjeta** | notebook, Mac, PC sin NVIDIA | imágenes con Codex (viene en el plan de ChatGPT), clips con Kling (gasta crédito), con el [microdrama-diario](https://github.com/linnoff88-dev/arckhe-microdrama-diario) | sí: 2 episodios de ejemplo |
 
 Por qué no "todo local" para todos: el MiniMax H3 en fp8 carga ~54 GB de pesos y pidió ~60 GB libres en nuestra medición.
 Una tarjeta de juego de 24 GB no carga ese modelo tal como se distribuye.
@@ -56,7 +56,7 @@ Leyenda: 🧠 tú + Claude Code · ⚙️ herramienta del kit · 🎬 modelo o s
 9. 🧠 **P12** — rehacer solo lo que tiene nota
 10. ⚙️🎬 **P13** — cola de la noche, un ítem a la vez, dentro del `guarda.sh`
 11. 🧠 **P14** — cerrar y exportar en 9:16, con la etiqueta de IA activada en la plataforma
-12. 🧠 Dónde publicar: [drama-ia-onde-publicar](https://github.com/linnoff88-dev/drama-ia-onde-publicar)
+12. 🧠 Dónde publicar: [drama-ia-onde-publicar](https://github.com/linnoff88-dev/arckhe-drama-ia-onde-publicar)
 
 ## Cuánto cuesta
 

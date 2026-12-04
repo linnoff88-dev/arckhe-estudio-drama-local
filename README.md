@@ -16,8 +16,8 @@ O método tem nome: **estúdio por rota**. A mesma sequência de 14 prompts serv
 | Rota | Para quem | O que roda onde | Testada por nós |
 |---|---|---|---|
 | **Tudo no seu PC** | placa com ~60 GB livres (DGX Spark, estação de trabalho) | ComfyUI + MiniMax H3 (imagem e vídeo), lip-sync opcional | parcial: H3 e LongCat-Avatar rodaram num DGX Spark |
-| **Misto** | PC com placa NVIDIA comum (8 a 48 GB) | imagem grátis na nuvem (Agnes), voz local, câmera em código, painel pronto do [motor-microdramas](https://github.com/linnoff88-dev/motor-microdramas) | sim: piloto de 8 min, 4 episódios |
-| **Sem placa** | notebook, Mac, PC sem NVIDIA | imagens pelo Codex (vem no plano do ChatGPT), clipes pelo Kling (gasta crédito), com o [microdrama-diario](https://github.com/linnoff88-dev/microdrama-diario) | sim: 2 episódios de exemplo |
+| **Misto** | PC com placa NVIDIA comum (8 a 48 GB) | imagem grátis na nuvem (Agnes), voz local, câmera em código, painel pronto do [motor-microdramas](https://github.com/linnoff88-dev/arckhe-motor-microdramas) | sim: piloto de 8 min, 4 episódios |
+| **Sem placa** | notebook, Mac, PC sem NVIDIA | imagens pelo Codex (vem no plano do ChatGPT), clipes pelo Kling (gasta crédito), com o [microdrama-diario](https://github.com/linnoff88-dev/arckhe-microdrama-diario) | sim: 2 episódios de exemplo |
 
 Por que não "tudo local" para todo mundo: o MiniMax H3 em fp8 carrega ~54 GB de pesos e pediu ~60 GB livres na nossa medição.
 Uma placa de jogo de 24 GB não carrega esse modelo como ele é distribuído.
@@ -56,7 +56,7 @@ Legenda: 🧠 você + Claude Code · ⚙️ ferramenta do kit · 🎬 modelo ou 
 9. 🧠 **P12** — refazer só o que tem nota
 10. ⚙️🎬 **P13** — fila da noite, um item por vez, dentro do `guarda.sh`
 11. 🧠 **P14** — fechar e exportar em 9:16, com o rótulo de IA ligado na plataforma
-12. 🧠 Onde publicar: [drama-ia-onde-publicar](https://github.com/linnoff88-dev/drama-ia-onde-publicar)
+12. 🧠 Onde publicar: [drama-ia-onde-publicar](https://github.com/linnoff88-dev/arckhe-drama-ia-onde-publicar)
 
 ## Quanto custa
 

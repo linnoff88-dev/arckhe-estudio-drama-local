@@ -1,6 +1,6 @@
 # estudio-drama-local
 
-[![Studio — Drama on your PC](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-estudio-drama-local/guia/en/)
+[![Studio — Drama on your PC](https://linnoff88-dev.github.io/arckhe-estudio-drama-local/guia/)](https://linnoff88-dev.github.io/arckhe-estudio-drama-local/guia/en/)
 
 [Português](README.md) · **🇺🇸 English** · [Español](README.es.md)
 
@@ -16,8 +16,8 @@ The method has a name: **studio by route**. The same sequence of 14 prompts serv
 | Route | Who it's for | What runs where | Tested by us |
 |---|---|---|---|
 | **All on your PC** | a card with ~60 GB free (DGX Spark, workstation) | ComfyUI + MiniMax H3 (image and video), optional lip-sync | partial: H3 and LongCat-Avatar ran on a DGX Spark |
-| **Mixed** | PC with a regular NVIDIA card (8 to 48 GB) | free image generation in the cloud (Agnes), local voice, camera in code, ready-made panel from [motor-microdramas](https://github.com/linnoff88-dev/motor-microdramas) | yes: 8-minute pilot, 4 episodes |
-| **No card** | laptop, Mac, PC without NVIDIA | images via Codex (included in the ChatGPT plan), clips via Kling (spends credits), with [microdrama-diario](https://github.com/linnoff88-dev/microdrama-diario) | yes: 2 sample episodes |
+| **Mixed** | PC with a regular NVIDIA card (8 to 48 GB) | free image generation in the cloud (Agnes), local voice, camera in code, ready-made panel from [motor-microdramas](https://github.com/linnoff88-dev/arckhe-motor-microdramas) | yes: 8-minute pilot, 4 episodes |
+| **No card** | laptop, Mac, PC without NVIDIA | images via Codex (included in the ChatGPT plan), clips via Kling (spends credits), with [microdrama-diario](https://github.com/linnoff88-dev/arckhe-microdrama-diario) | yes: 2 sample episodes |
 
 Why not "all local" for everyone: MiniMax H3 in fp8 loads ~54 GB of weights and needed ~60 GB free in our measurement.
 A 24 GB gaming card can't load this model as it is distributed.
@@ -56,7 +56,7 @@ Legend: 🧠 you + Claude Code · ⚙️ kit tool · 🎬 model or service
 9. 🧠 **P12** — redo only what has notes
 10. ⚙️🎬 **P13** — overnight queue, one item at a time, inside `guarda.sh`
 11. 🧠 **P14** — wrap up and export in 9:16, with the AI label turned on in the platform
-12. 🧠 Where to publish: [drama-ia-onde-publicar](https://github.com/linnoff88-dev/drama-ia-onde-publicar)
+12. 🧠 Where to publish: [drama-ia-onde-publicar](https://github.com/linnoff88-dev/arckhe-drama-ia-onde-publicar)
 
 ## How much it costs
 
